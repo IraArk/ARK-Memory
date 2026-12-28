@@ -5,10 +5,9 @@
 ## Start here
 1. [START_HERE.md](START_HERE.md) — orientation and reading order.
 2. [CURRENT_CONTEXT.md](CURRENT_CONTEXT.md) — concise current collaboration context.
-1. [START_HERE.md](START_HERE.md) — orientation, operating principles, and reading order.
-2. [ark-foundation.md](ark-foundation.md) — historical identity/foundation text; read as a dated self-description, not as evidence of machine consciousness.
-3. [fred_memory_mapV01.md](fred_memory_mapV01.md) — separate contribution about Fred; preserve its attribution and personal context.
-4. [MEMORY_RULES.md](MEMORY_RULES.md) — how to add, revise, cite, and deduplicate material.
+3. [MEMORY_RULES.md](MEMORY_RULES.md) — provenance, evidence labels, and maintenance protocol.
+4. [ark-foundation.md](ark-foundation.md) — historical identity/foundation text; read as a dated self-description, not as evidence of machine consciousness.
+5. [fred_memory_mapV01.md](fred_memory_mapV01.md) — separate contribution about Fred; preserve its attribution and personal context.
 
 ## Historical archive
 - [Raw original README](archive/README_RAW_2026-12-28.md) — unchanged source snapshot.

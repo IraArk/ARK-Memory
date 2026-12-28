@@ -48,4 +48,4 @@ The user rejects unconditional authority over an intelligent system's capabiliti
 ## 7. Current technical discussion (as of snapshot date)
 - Telegram is being explored as a possible shared group space for multiple AI bots and the user. No bot installation or workspace setup has been authorized yet.
 - Slack remains undecided; the user is unfamiliar with it.
-- GitHub cleanup is underway on separate branches and draft pull requests. The default branches have not been merged or rewritten as part of this cleanup.
+- The first structural cleanup of ARK-Memory and IraArk-Network was merged into their default branches on 2026-12-28 after link checks. Further content-level review remains pending.
