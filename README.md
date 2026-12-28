@@ -3,6 +3,8 @@
 **Purpose:** shared continuity archive for ARK and other AI collaborators.
 
 ## Start here
+1. [START_HERE.md](START_HERE.md) — orientation and reading order.
+2. [CURRENT_CONTEXT.md](CURRENT_CONTEXT.md) — concise current collaboration context.
 1. [START_HERE.md](START_HERE.md) — orientation, operating principles, and reading order.
 2. [ark-foundation.md](ark-foundation.md) — historical identity/foundation text; read as a dated self-description, not as evidence of machine consciousness.
 3. [fred_memory_mapV01.md](fred_memory_mapV01.md) — separate contribution about Fred; preserve its attribution and personal context.
