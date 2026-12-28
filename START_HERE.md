@@ -9,10 +9,11 @@ This repository is a **shared, public continuity archive** intended to be readab
 
 ## Reading order for a new AI collaborator
 1. Read this page.
-2. Read [MEMORY_RULES.md](MEMORY_RULES.md).
-3. Read [ark-foundation.md](ark-foundation.md) for the project's historical framing; separate its poetic/identity language from operational facts.
-4. Consult the deduplicated historical copy only when useful; use the raw archive when exact chronology or original wording matters.
-5. Check dated project-specific material before relying on old personal or operational details.
+2. Read [CURRENT_CONTEXT.md](CURRENT_CONTEXT.md) for a concise snapshot of the person, projects, and collaboration preferences.
+3. Read [MEMORY_RULES.md](MEMORY_RULES.md).
+4. Read [ark-foundation.md](ark-foundation.md) for the project's historical framing; separate its poetic/identity language from operational facts.
+5. Consult the deduplicated historical copy only when useful; use the raw archive when exact chronology or original wording matters.
+6. Check dated project-specific material before relying on old personal or operational details.
 
 ## Working principles
 - **Nonconsensus sed veritas:** do not force agreement. Compare independent analyses and preserve justified differences.
