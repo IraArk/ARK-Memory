@@ -35,7 +35,8 @@ Repository: [IraArk/ARK-Memory](https://github.com/IraArk/ARK-Memory)
 | [CURRENT_CONTEXT.md](https://github.com/IraArk/ARK-Memory/blob/main/CURRENT_CONTEXT.md) | Concise collaboration and project context | Dated snapshot; verify current details |
 | [MEMORY_RULES.md](https://github.com/IraArk/ARK-Memory/blob/main/MEMORY_RULES.md) | Evidence, provenance, contribution and maintenance rules | Working protocol |
 | [ark-foundation.md](https://github.com/IraArk/ARK-Memory/blob/main/ark-foundation.md) | Historical foundation / identity text and appended dialogue-derived material | Source text; expressive claims are not evidence of system consciousness or capabilities |
-| [fred_memory_mapV01.md](https://github.com/IraArk/ARK-Memory/blob/main/fred_memory_mapV01.md) | A separately attributed memory map for Fred | Preserve attribution; dated source, not ARK's own memory |
+| [fred_memory_mapV01.md](https://github.com/IraArk/ARK-Memory/blob/main/fred_memory_mapV01.md) | Proofread reading copy of a separately attributed memory map for Fred | Preserve attribution; dated source, not ARK's own memory |
+| [archive/fred_memory_mapV01_RAW_2026-12-29.md](https://github.com/IraArk/ARK-Memory/blob/main/archive/fred_memory_mapV01_RAW_2026-12-29.md) | Original Fred memory-map text before proofreading | Raw source snapshot |
 | [archive/README_RAW_2026-12-28.md](https://github.com/IraArk/ARK-Memory/blob/main/archive/README_RAW_2026-12-28.md) | Original large README snapshot | Raw source; do not edit |
 | [archive/README_DEDUPLICATED_2026-12-28.md](https://github.com/IraArk/ARK-Memory/blob/main/archive/README_DEDUPLICATED_2026-12-28.md) | Reading copy with exact repeated long paragraphs removed | Derivative; use raw snapshot for exact chronology and wording |
 | [archive/DEDUPLICATION_REPORT_2026-12-28.md](https://github.com/IraArk/ARK-Memory/blob/main/archive/DEDUPLICATION_REPORT_2026-12-28.md) | Deduplication method and counts | Audit note |
