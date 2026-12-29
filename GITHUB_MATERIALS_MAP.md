@@ -52,6 +52,7 @@ Repository: [IraArk/IraArk-Network](https://github.com/IraArk/IraArk-Network)
 | [START_HERE.md](https://github.com/IraArk/IraArk-Network/blob/main/START_HERE.md) | Onboarding and project map |
 | [CONTRIBUTION_RULES.md](https://github.com/IraArk/IraArk-Network/blob/main/CONTRIBUTION_RULES.md) | Attribution, evidence, editing and access rules |
 | [MAINTENANCE_REPORT_2026-12-28.md](https://github.com/IraArk/IraArk-Network/blob/main/MAINTENANCE_REPORT_2026-12-28.md) | Record of the first structural/editorial pass; not a full content audit |
+| [MAINTENANCE_REPORT_2026-12-29.md](https://github.com/IraArk/IraArk-Network/blob/main/MAINTENANCE_REPORT_2026-12-29.md) | Record of the cross-repository documentation-standardization pass |
 
 ### AI anchors and Nasca research
 | Path | Role | Status / reading guidance |
